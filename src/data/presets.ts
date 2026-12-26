@@ -1,0 +1,173 @@
+import type { DemoPreset, Product } from '@/types/karigar';
+
+export const DEMO_PRESETS: DemoPreset[] = [
+  {
+    id: 'preset-banarasi',
+    label: 'Preset 1: Banarasi Saree (Bhojpuri/Hindi)',
+    shortTitle: 'Banarasi Katan Silk',
+    district: 'Varanasi',
+    language: 'bho',
+    imageType: 'saree',
+    artisanName: 'Rameshwar Prasad Maurya',
+    artisanId: 'KS-VNS-1042',
+    rawTranscript:
+      'Ye shuddh Banarasi Katan silk saree hai, haath se zari ka kaam kiya hai, 15 din lage banane mein. Chaar hazaar tak mil jata hai local bazaar mein.',
+  },
+  {
+    id: 'preset-chikankari',
+    label: 'Preset 2: Chikankari Kurta (Hinglish)',
+    shortTitle: 'Lucknowi Chikankari',
+    district: 'Lucknow',
+    language: 'hinglish',
+    imageType: 'kurta',
+    artisanName: 'Farzana Begum',
+    artisanId: 'KS-LKO-2087',
+    rawTranscript:
+      'Asli hand-embroidered Lucknowi Chikankari kurta, pure cotton mulmul, shadow work hai, ek hafta laga.',
+  },
+  {
+    id: 'preset-moradabad',
+    label: 'Preset 3: Moradabad Brass Urli (Hindi)',
+    shortTitle: 'Moradabad Brass',
+    district: 'Moradabad',
+    language: 'hi',
+    imageType: 'brass',
+    artisanName: 'Mohammad Saleem Ansari',
+    artisanId: 'KS-MBD-3115',
+    rawTranscript:
+      'Peetal ki nakkashi wali urli bowl hai, antique brass finish, festival aur home decor ke liye best.',
+  },
+];
+
+export const INITIAL_MARKETPLACE_PRODUCTS: Product[] = [
+  {
+    id: 'odop-vns-001',
+    titleEn: 'Pure Katan Silk Banarasi Saree with Handwoven Zari Brocade',
+    titleHi: 'शुद्ध कतान सिल्क बनारसी साड़ी (हाथ से बनी ज़री ब्रोकेड)',
+    district: 'Varanasi',
+    craftCategory: 'Banarasi Handloom Silk',
+    giTag: 'GI-UP-BANARAS-001',
+    artisanName: 'Haji Abdul Rashid Weaver Guild',
+    artisanId: 'KS-VNS-1008',
+    rawQuote:
+      'Shuddh katan resham aur kadhua zari se pit-loom par 18 din mein buna gaya hai. Har booti haath se bani hai.',
+    description:
+      'Handwoven on a traditional pit-loom in Madanpura, Varanasi, this heirloom Katan silk Banarasi saree features intricate kadhua zari floral motifs along the pallu and border. Verified under Uttar Pradesh ODOP & GI-tagged handloom provenance.',
+    materials: ['Pure Katan Mulberry Silk', 'Tested Gold Zari', 'Natural Dye'],
+    craftDays: 18,
+    pricing: {
+      localWholesaleInr: 4500,
+      recommendedRetailInr: 9499,
+      exportPriceUsd: 126,
+      artisanMarginGainPercent: 111,
+    },
+    provenanceHash: '0x9a4c71e8b32f50d14a6c82f1b7e09d33c4a21f8e',
+    createdAt: '2026-12-18T10:30:00.000Z',
+    imageType: 'saree',
+    language: 'bho',
+  },
+  {
+    id: 'odop-lko-002',
+    titleEn: 'Hand-Embroidered Mulmul Chikankari Kurta (Shadow Work)',
+    titleHi: 'हाथ से कढ़ाई किया हुआ मलमल चिकनकारी कुर्ता',
+    district: 'Lucknow',
+    craftCategory: 'Lucknowi Chikankari Embroidery',
+    giTag: 'GI-UP-LUCKNOW-042',
+    artisanName: 'Shabnam Khatoon',
+    artisanId: 'KS-LKO-2019',
+    rawQuote:
+      'Pure malmal kapde par bakhiya aur phanda taanke se haath ki chikankari hai, 8 din ki mehnat lagi hai.',
+    description:
+      'Crafted by women artisans in Chowk, Lucknow, this breathable pure cotton mulmul kurta showcases authentic shadow-work (bakhiya) and French knot (phanda) stitches. Zero machine embroidery—each motif is block-printed with washable neel and hand-stitched.',
+    materials: ['100% Cotton Mulmul', 'Resham Embroidery Thread', 'Hand-Stitched Bakhiya'],
+    craftDays: 8,
+    pricing: {
+      localWholesaleInr: 1250,
+      recommendedRetailInr: 2950,
+      exportPriceUsd: 40,
+      artisanMarginGainPercent: 136,
+    },
+    provenanceHash: '0x4d8e20f7c19a6b3e55d01c94f8a27b61e3c05a12',
+    createdAt: '2026-12-19T14:15:00.000Z',
+    imageType: 'kurta',
+    language: 'hinglish',
+  },
+  {
+    id: 'odop-mbd-003',
+    titleEn: 'Hand-Engraved Antique Brass Urli Bowl (Nakkashi Finish)',
+    titleHi: 'हाथ से नक्काशी किया हुआ एंटीक पीतल उरली बाउल',
+    district: 'Moradabad',
+    craftCategory: 'Moradabad Brassware (Peetal Nagri)',
+    giTag: 'ODOP-UP-MORADABAD-019',
+    artisanName: 'Ustad Irfan Ahmad Karkhana',
+    artisanId: 'KS-MBD-3044',
+    rawQuote:
+      'Bhari peetal ko dhalai karke haath se phool-patti ki nakkashi aur antique finish diya hai.',
+    description:
+      'Sand-cast in solid heavy-gauge brass and hand-chiseled with traditional floral nakkashi patterns by third-generation metalworkers in Moradabad. Ideal for floating flowers, festive centerpieces, and heritage hospitality interiors.',
+    materials: ['Solid Recycled Brass', 'Hand-Chiseled Nakkashi', 'Antique Oxidized Patina'],
+    craftDays: 6,
+    pricing: {
+      localWholesaleInr: 1700,
+      recommendedRetailInr: 3750,
+      exportPriceUsd: 49,
+      artisanMarginGainPercent: 121,
+    },
+    provenanceHash: '0x7c1f94a2e68d30b5c41e9a77d2f03b88a5e14c90',
+    createdAt: '2026-12-20T09:45:00.000Z',
+    imageType: 'brass',
+    language: 'hi',
+  },
+  {
+    id: 'odop-bhd-004',
+    titleEn: 'Hand-Knotted Wool & Silk Geometric Heritage Carpet (4×6 ft)',
+    titleHi: 'हाथ से बुना ऊन और सिल्क भदोही कालीन (4×6 फीट)',
+    district: 'Bhadohi',
+    craftCategory: 'Bhadohi Hand-Knotted Carpets',
+    giTag: 'GI-UP-BHADOHI-009',
+    artisanName: 'Brijesh Kumar Bind',
+    artisanId: 'KS-BHD-4012',
+    rawQuote:
+      'New Zealand oon aur bamboo silk se ek-ek gaanth haath se baandh kar 35 din mein taiyaar kiya hai.',
+    description:
+      'Individually hand-knotted at 120 knots per square inch on a vertical loom in Bhadohi—India’s Carpet City. Blends lustrous wool and silk yarn in a timeless geometric medallion weave built to last generations.',
+    materials: ['Hand-Spun Wool', 'Mulberry Silk Highlights', 'Cotton Warp Foundation'],
+    craftDays: 35,
+    pricing: {
+      localWholesaleInr: 7800,
+      recommendedRetailInr: 16800,
+      exportPriceUsd: 218,
+      artisanMarginGainPercent: 115,
+    },
+    provenanceHash: '0x2b6e58d1a94f7c03e82b1d66f3a90c45d7e82b31',
+    createdAt: '2026-12-21T16:20:00.000Z',
+    imageType: 'carpet',
+    language: 'hi',
+  },
+  {
+    id: 'odop-agr-005',
+    titleEn: 'Pietra Dura Makrana Marble Inlay Decorative Plate (10-inch)',
+    titleHi: 'पिएत्रा ड्यूरा मकराना संगमरमर इनले सजावटी प्लेट',
+    district: 'Agra',
+    craftCategory: 'Agra Parchinkari (Marble Inlay)',
+    giTag: 'ODOP-UP-AGRA-027',
+    artisanName: 'Devendra Singh Kushwaha',
+    artisanId: 'KS-AGR-5031',
+    rawQuote:
+      'Makrana sangmarmar par lapis lazuli aur malachite patthar se Taj Mahal jaisi parchinkari ki hai.',
+    description:
+      'Hand-carved from translucent white Makrana marble and inlaid with semi-precious lapis lazuli, malachite, and carnelian stones using centuries-old Mughal parchinkari techniques preserved in Agra.',
+    materials: ['White Makrana Marble', 'Lapis Lazuli & Malachite', 'Natural Semi-Precious Inlay'],
+    craftDays: 12,
+    pricing: {
+      localWholesaleInr: 2200,
+      recommendedRetailInr: 4950,
+      exportPriceUsd: 65,
+      artisanMarginGainPercent: 125,
+    },
+    provenanceHash: '0x6e3a19c5d82b47f0a19c6e44b5d08f23c1a79e64',
+    createdAt: '2026-12-22T11:10:00.000Z',
+    imageType: 'marble',
+    language: 'hi',
+  },
+];
